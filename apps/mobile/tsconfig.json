@@ -1,0 +1,20 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@repo/backend/api": ["../../packages/backend/convex/_generated/api"],
+      "@repo/backend/dataModel": ["../../packages/backend/convex/_generated/dataModel"],
+      "@repo/backend/models": ["../../packages/backend/convex/models"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ],
+  "exclude": ["node_modules"]
+}

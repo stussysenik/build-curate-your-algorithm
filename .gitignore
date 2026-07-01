@@ -1,0 +1,36 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# turbo
+.turbo/
+
+# expo
+apps/*/.expo/
+apps/*/dist/
+apps/*/web-build/
+*.tsbuildinfo
+
+# convex
+.convex/
+
+# env
+.env
+.env.*
+!.env.example
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+ios/
+android/
+
+# os / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
